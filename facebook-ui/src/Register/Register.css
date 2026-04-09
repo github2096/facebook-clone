@@ -1,0 +1,43 @@
+.registerPage{
+background:#f0f2f5;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.registerBox{
+background:white;
+width:350px;
+padding:20px;
+border-radius:8px;
+box-shadow:0 0 10px gray;
+text-align:center;
+}
+
+.registerBox h2{
+margin-bottom:15px;
+}
+
+.registerBox input{
+width:100%;
+padding:10px;
+margin:5px 0;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+.registerBtn{
+background:#42b72a;
+color:white;
+border:none;
+padding:10px;
+width:100%;
+margin-top:10px;
+border-radius:6px;
+cursor:pointer;
+}
+
+.registerBtn:hover{
+background:#36a420;
+}

@@ -1,0 +1,308 @@
+/* MAIN LAYOUT */
+.Main {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+}
+
+/* ================= LEFT SIDEBAR ================= */
+
+.Rside {
+  background: white;
+  border-radius: 15px;
+  padding: 15px;
+  height: fit-content;
+
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+/* Profile */
+.Profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.4rem;
+  font-weight: 600;
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.Profile:hover {
+  background-color: #e4e6eb;
+}
+
+.Profile img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+/* Menu Items */
+.Pro {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  width: 100%;
+  font-size: 1.4rem;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.Pro:hover {
+  background-color: #e4e6eb;
+}
+
+/* Shortcuts */
+.Profiles {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.3rem;
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.Profiles:hover {
+  background-color: #e4e6eb;
+}
+
+.Profiles img {
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+}
+
+/* ================= RIGHT SIDEBAR ================= */
+
+.Lside {
+  background: white;
+  border-radius: 15px;
+  padding: 15px;
+
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+/* Header */
+.Contact {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.Contacts {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.Chaticon {
+  display: flex;
+  gap: 10px;
+}
+
+.Icon {
+  padding: 10px 30px;
+  border-radius: 10px;
+}
+
+.Icon:hover {
+  background-color: #f0f2f5;
+}
+
+.Icon.active {
+  border-bottom: 3px solid #1877f2;
+}
+
+/* Contact List */
+.Profilee {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.3rem;
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  position: relative;
+}
+
+.Profilee:hover {
+  background-color: #e4e6eb;
+}
+
+.Profilee img {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+}
+
+/* Online green dot */
+.Profilee::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  background: #31a24c;
+  border-radius: 50%;
+  position: absolute;
+  left: 28px;
+  bottom: 8px;
+  border: 2px solid white;
+}
+
+/* ================= CENTER ================= */
+
+.MainArea {
+  flex: 0.5;
+  max-width: 600px;
+  padding: 20px;
+}
+
+/* Stories */
+.addStory {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.Story {
+  width: 120px;
+  height: 210px;
+  border-radius: 12px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.Story:hover {
+  transform: scale(1.05);
+}
+
+.Story span {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  color: white;
+}
+
+/* Post box */
+.message {
+  background: white;
+  border-radius: 15px;
+  padding: 15px;
+  margin-top: 20px;
+
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+.Post {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.Post img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.Post input {
+  flex: 1;
+  height: 40px;
+  border-radius: 20px;
+  border: none;
+  padding: 0 10px;
+  background: #f0f2f5;
+}
+
+/* Post actions */
+.ico {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.icone {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.icone:hover {
+  background-color: #e4e6eb;
+}
+
+/* Post card */
+.Posted {
+  border-radius: 15px;
+  overflow: hidden;
+  margin-top: 20px;
+
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.Posted:hover {
+  transform: translateY(-5px);
+}
+
+.SimpliLearn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.caption {
+  margin-top: 10px;
+}
+
+.Comment {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 10px;
+}
+
+.Like {
+  cursor: pointer;
+}
+.Like:hover {
+  color: #1877f2;
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+.dark {
+  background: #18191a;
+  color: white;
+}
+
+.dark .header,
+.dark .message,
+.dark .Posted,
+.dark .Rside,
+.dark .Lside {
+  background: #242526;
+}
+
+/* Smooth UI */
+* {
+  transition: all 0.2s ease-in-out;
+}
+.logo-text {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #1877f2;
+}
+
+.logo-text {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #1877f2;
+}
